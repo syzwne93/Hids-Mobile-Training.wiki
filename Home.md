@@ -20,4 +20,9 @@ ion-content {
   <ion-button (click)="nextpage()">Home</ion-button>
   <ion-button routerLink="/search" >CARIAN</ion-button>
 
+
+
+
+
+
  

@@ -5,7 +5,7 @@ Mohamad syazwan bin zoo
 [Ionic Documentation](https://ionicframework.com/docs/api/action-sheet)
 [Ionic Icon](https://ionicframework.com/docs/v3/ionicons/)
 
-<ion-button routerLink="/search" >CARIAN</ion-button>
+ion-button routerLink="/search" >CARIAN</ion-button>
 
 ion-content {
     color: #fff !important;

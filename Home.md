@@ -15,7 +15,7 @@ ion-content {
 
     <ion-back-button defaultHref="/tabs/tab1"></ion-back-button>
 
-<form>
+
 <div>
     <ion-input type="text" placeholder="SUMBER"></ion-input>
 
@@ -30,7 +30,7 @@ ion-content {
             </ion-item>
               
 </div>
-</form>
+
 
 css
 

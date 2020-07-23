@@ -1,0 +1,1 @@
+<ion-button routerLink="/search" >CARIAN</ion-button>

@@ -10,3 +10,14 @@ ion-content {
     color: #fff !important;
   --background: url("../../assets/imgs/bg.png") 0 0/100% 100% no-repeat;
   }
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Tab 1</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-button (click)="nextpage()">Home</ion-button>
+  <ion-button routerLink="/search" >CARIAN</ion-button>
+
+ 

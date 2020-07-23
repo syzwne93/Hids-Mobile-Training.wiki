@@ -16,20 +16,18 @@ ion-content {
     <ion-back-button defaultHref="/tabs/tab1"></ion-back-button>
 
 
-<div>
-    <ion-input type="text" placeholder="SUMBER"></ion-input>
+div>
+    ion-input type="text" placeholder="SUMBER"></ion-input>
 
                    <ion-item id="rounded">
-                <ion-label fixed id="date-right">{{ hids.labels[6]}}</ion-label>
                 <ion-datetime displayFormat="DD/MM/YYYY" pickerFormat="DD MMMM YYYY" placeholder="" min="1400" required="required" [(ngModel)]="start" [dayNames]="hids.dayNames" [monthNames]="hids.monthNames" [doneText]="hids.labels[20]" [cancelText]="hids.labels[21]"></ion-datetime>
             </ion-item>
         
             <ion-item id="rounded">
-                <ion-label fixed id="date-right">{{ hids.labels[7]}}</ion-label>
                 <ion-datetime displayFormat="DD/MM/YYYY" pickerFormat="DD MMMM YYYY" placeholder="" min="1400" required="required" [(ngModel)]="end" [dayNames]="hids.dayNames" [monthNames]="hids.monthNames" [doneText]="hids.labels[20]" [cancelText]="hids.labels[21]" ></ion-datetime>
             </ion-item>
               
-</div>
+div>
 
 
 css
